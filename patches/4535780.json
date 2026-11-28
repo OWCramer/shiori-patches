@@ -1,0 +1,42 @@
+{
+  "appID": 4535780,
+  "title": "Love is Undead",
+  "patches": [
+    {
+      "id": "saikey-love-is-undead-patch",
+      "name": "Love is Undead patch",
+      "kind": "adult",
+      "official": true,
+      "by": "Saikey Studios",
+      "source": {
+        "site": "saikey",
+        "page": "https://saikeystudios.com/product/185326/love-is-undead/",
+        "key": "https://saikeystudios.com/patches/?patch_product=185326&patch_item=36c6b66d-60e6-42ac-8400-fc1d524daa94"
+      },
+      "version": null,
+      "languages": [
+        "en",
+        "ja",
+        "zh-hans",
+        "zh-hant"
+      ],
+      "adult": true,
+      "branch": null,
+      "status": "ok",
+      "verified": false,
+      "notes": "",
+      "files": [
+        {
+          "host": "page",
+          "url": "https://saikeystudios.com/patches/?patch_product=185326&patch_item=36c6b66d-60e6-42ac-8400-fc1d524daa94",
+          "name": null,
+          "format": null,
+          "size": null,
+          "sha256": null
+        }
+      ],
+      "added": "2026-11-28",
+      "checked": "2026-11-28"
+    }
+  ]
+}
