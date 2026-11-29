@@ -39,7 +39,7 @@
         }
       ],
       "added": "2026-10-11",
-      "checked": "2026-11-22"
+      "checked": "2026-11-29"
     },
     {
       "id": "vndb-discontinuous-existence",
@@ -216,6 +216,46 @@
       ],
       "added": "2026-10-11",
       "checked": "2026-11-26"
+    },
+    {
+      "id": "vndb-knockin-on-heavens-door-choice-patch",
+      "name": "Knockin' on Heavens Door Choice Patch",
+      "kind": "translation",
+      "official": false,
+      "by": "Fan patch",
+      "source": {
+        "site": "vndb",
+        "page": "https://vndb.org/r171294",
+        "key": "r171294",
+        "origin": "https://x.com/wodahsreeves/status/2123688699561132141"
+      },
+      "version": null,
+      "languages": [
+        "en"
+      ],
+      "adult": false,
+      "branch": null,
+      "status": "ok",
+      "verified": false,
+      "notes": "Listed on VNDB; the download is on the patch's own page.",
+      "files": [
+        {
+          "host": "page",
+          "url": "https://x.com/wodahsreeves/status/2123688699561132141",
+          "name": "Subahibi_EN_KOHD_choice.rar",
+          "format": "rar",
+          "mirrors": [
+            {
+              "host": "mega",
+              "url": "https://mega.nz/file/l3ZgUQIS#EhbZ5yu_wOACOyI-gtSF_Us9cdIa5nNzaP5erL5cyt8"
+            }
+          ],
+          "size": 109290,
+          "sha256": "0c3aa858abf841c8e80071b343b53fc7d4e8c7abdcd94dbfdcd5521d98fcf1d4"
+        }
+      ],
+      "added": "2026-11-29",
+      "checked": "2026-11-29"
     },
     {
       "id": "vndb-knockin-on-heavens-door-patch",
