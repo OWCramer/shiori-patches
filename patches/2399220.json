@@ -105,22 +105,20 @@
     },
     {
       "id": "vndb-jp-restoration-patch-with-dual-language-display",
-      "name": "JP restoration patch with dual language display",
+      "name": "JP restoration patch (taken down)",
       "kind": "translation",
       "official": false,
-      "by": "That-Ruben",
+      "by": "Fan patch",
       "source": {
         "site": "vndb",
         "page": "https://vndb.org/r161402",
-        "key": "r161402",
-        "origin": "https://that-ruben.vercel.app/nukitashi"
+        "key": "r161402"
       },
       "version": null,
       "languages": [
-        "en",
-        "ja"
+        "en"
       ],
-      "adult": true,
+      "adult": false,
       "branch": null,
       "status": "ok",
       "verified": false,
@@ -128,21 +126,15 @@
       "files": [
         {
           "host": "page",
-          "url": "https://that-ruben.vercel.app/nukitashi",
+          "url": "https://vndb.org/r161402",
           "name": null,
           "format": null,
           "size": null,
-          "sha256": null,
-          "mirrors": [
-            {
-              "host": "page",
-              "url": "https://catbox.moe/c/anetpf"
-            }
-          ]
+          "sha256": null
         }
       ],
       "added": "2026-10-11",
-      "checked": "2026-11-26"
+      "checked": "2026-12-02"
     }
   ]
 }
