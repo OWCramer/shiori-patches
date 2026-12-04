@@ -12,7 +12,7 @@
         "site": "vndb",
         "page": "https://vndb.org/r55741",
         "key": "r55741",
-        "origin": "https://www.mangagamer.com/r18/detail.php?product_code=1044"
+        "origin": "https://mangagamer.org/patch/"
       },
       "version": null,
       "languages": [
@@ -25,8 +25,8 @@
       "notes": "Listed on VNDB; the download is on the patch's own page.",
       "files": [
         {
-          "host": "store",
-          "url": "https://www.mangagamer.com/r18/detail.php?product_code=1044",
+          "host": "page",
+          "url": "https://mangagamer.org/patch/",
           "name": null,
           "format": null,
           "size": null,
@@ -34,7 +34,7 @@
         }
       ],
       "added": "2026-10-14",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "id": "uncensorpatch-uncensor-patch",
@@ -67,7 +67,7 @@
         }
       ],
       "added": "2026-10-11",
-      "checked": "2026-11-22"
+      "checked": "2026-11-29"
     },
     {
       "id": "vndb-maidens-of-michael-mosaic-restoration-patch",
@@ -101,7 +101,7 @@
         }
       ],
       "added": "2026-10-11",
-      "checked": "2026-11-26"
+      "checked": "2026-12-03"
     }
   ]
 }

@@ -33,7 +33,7 @@
         }
       ],
       "added": "2026-10-11",
-      "checked": "2026-11-23"
+      "checked": "2026-11-30"
     },
     {
       "id": "vndb-improved-readability-mod",
@@ -67,7 +67,7 @@
         }
       ],
       "added": "2026-10-11",
-      "checked": "2026-11-26"
+      "checked": "2026-12-03"
     },
     {
       "id": "vndb-improvement-patch",
@@ -106,26 +106,22 @@
         }
       ],
       "added": "2026-10-11",
-      "checked": "2026-11-22"
+      "checked": "2026-11-29"
     },
     {
       "id": "vndb-japanese-language-restoration-hotkey-toggle-patch",
-      "name": "Japanese Language Restoration & Hotkey Toggle Patch",
+      "name": "Japanese Language Restoration (taken down)",
       "kind": "translation",
       "official": false,
-      "by": "That-Ruben",
+      "by": "Fan patch",
       "source": {
         "site": "vndb",
         "page": "https://vndb.org/r160910",
-        "key": "r160910",
-        "origin": "https://that-ruben.vercel.app/kara-no-shoujo"
+        "key": "r160910"
       },
       "version": null,
       "languages": [
-        "en",
-        "ja",
-        "zh-Hans",
-        "zh-Hant"
+        "en"
       ],
       "adult": false,
       "branch": null,
@@ -135,21 +131,15 @@
       "files": [
         {
           "host": "page",
-          "url": "https://that-ruben.vercel.app/kara-no-shoujo",
+          "url": "https://vndb.org/r160910",
           "name": null,
           "format": null,
           "size": null,
-          "sha256": null,
-          "mirrors": [
-            {
-              "host": "page",
-              "url": "https://catbox.moe/c/67gbnl"
-            }
-          ]
+          "sha256": null
         }
       ],
       "added": "2026-10-11",
-      "checked": "2026-11-26"
+      "checked": "2026-12-02"
     }
   ]
 }

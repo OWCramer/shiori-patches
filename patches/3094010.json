@@ -33,7 +33,7 @@
         }
       ],
       "added": "2026-10-14",
-      "checked": "2026-11-20"
+      "checked": "2026-11-28"
     },
     {
       "id": "vndb-fan-patch",
@@ -67,7 +67,7 @@
         }
       ],
       "added": "2026-10-14",
-      "checked": "2026-11-26"
+      "checked": "2026-12-03"
     },
     {
       "id": "vndb-honorifics-improvement-patch",
@@ -101,7 +101,7 @@
         }
       ],
       "added": "2026-10-14",
-      "checked": "2026-11-26"
+      "checked": "2026-12-03"
     },
     {
       "id": "vndb-improvement-patch",
@@ -135,14 +135,14 @@
         }
       ],
       "added": "2026-10-14",
-      "checked": "2026-11-26"
+      "checked": "2026-12-03"
     },
     {
       "id": "vndb-jp-restoration-patch",
-      "name": "JP restoration patch",
+      "name": "JP restoration patch (taken down)",
       "kind": "adult",
       "official": false,
-      "by": "That-Ruben",
+      "by": "Fan patch",
       "source": {
         "site": "vndb",
         "page": "https://vndb.org/r160772",
@@ -154,7 +154,7 @@
         "en",
         "ja"
       ],
-      "adult": true,
+      "adult": false,
       "branch": null,
       "status": "ok",
       "verified": false,
@@ -170,7 +170,7 @@
         }
       ],
       "added": "2026-10-14",
-      "checked": "2026-11-26"
+      "checked": "2026-12-02"
     }
   ]
 }
