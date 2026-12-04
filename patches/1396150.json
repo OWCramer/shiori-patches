@@ -37,7 +37,44 @@
         }
       ],
       "added": "2026-10-11",
-      "checked": "2026-11-27"
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "vndb-steam-edition-uncensored-patch",
+      "name": "Steam Edition Uncensored Patch",
+      "kind": "adult",
+      "official": false,
+      "by": "Fan patch",
+      "source": {
+        "site": "vndb",
+        "page": "https://vndb.org/r171737",
+        "key": "r171737",
+        "origin": "https://2dfan.com/downloads/25627"
+      },
+      "version": null,
+      "languages": [
+        "en",
+        "ja",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "adult": true,
+      "branch": null,
+      "status": "ok",
+      "verified": false,
+      "notes": "Listed on VNDB; the download is on the patch's own page.",
+      "files": [
+        {
+          "host": "page",
+          "url": "https://2dfan.com/downloads/25627",
+          "name": null,
+          "format": null,
+          "size": null,
+          "sha256": null
+        }
+      ],
+      "added": "2026-12-04",
+      "checked": "2026-12-04"
     }
   ]
 }
