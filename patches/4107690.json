@@ -1,0 +1,43 @@
+{
+  "appID": 4107690,
+  "title": "PUBPET SS",
+  "patches": [
+    {
+      "id": "saikey-pubpet-ss-patch",
+      "name": "PUBPET SS patch",
+      "kind": "adult",
+      "official": true,
+      "by": "Saikey Studios",
+      "source": {
+        "site": "saikey",
+        "page": "https://saikeystudios.com/patches/",
+        "key": "https://saikeystudios.com/zh-hant/patches/?patch_product=336353&patch_item=80c94cc6-7d61-4aef-92a2-9d9ffbcf1bc9"
+      },
+      "version": null,
+      "languages": [
+        "en",
+        "ja",
+        "ko",
+        "zh-hans",
+        "zh-hant"
+      ],
+      "adult": true,
+      "branch": null,
+      "status": "ok",
+      "verified": false,
+      "notes": "",
+      "files": [
+        {
+          "host": "page",
+          "url": "https://saikeystudios.com/zh-hant/patches/?patch_product=336353&patch_item=80c94cc6-7d61-4aef-92a2-9d9ffbcf1bc9",
+          "name": null,
+          "format": null,
+          "size": null,
+          "sha256": null
+        }
+      ],
+      "added": "2026-12-10",
+      "checked": "2026-12-10"
+    }
+  ]
+}

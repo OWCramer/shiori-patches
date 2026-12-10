@@ -28,12 +28,12 @@
           "url": "https://download.patch.moe/Saimin_Gakuen_Intrusion_Edition_patch.zip",
           "name": "Saimin_Gakuen_Intrusion_Edition_patch.zip",
           "format": "zip",
-          "size": null,
-          "sha256": null
+          "size": 1463626434,
+          "sha256": "518aa0f4ad22d9ca3d5c4cef2f048f039ed7b59fcb4d0717b9d6980c08b49096"
         }
       ],
       "added": "2026-12-03",
-      "checked": "2026-12-03"
+      "checked": "2026-12-10"
     }
   ]
 }
