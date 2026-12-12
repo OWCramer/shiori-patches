@@ -1,0 +1,42 @@
+{
+  "appID": 5089270,
+  "title": "Genius Witch’s Roper Ranch",
+  "patches": [
+    {
+      "id": "saikey-genius-witch-s-roper-ranch-patch",
+      "name": "Genius Witch’s Roper Ranch patch",
+      "kind": "adult",
+      "official": true,
+      "by": "Saikey Studios",
+      "source": {
+        "site": "saikey",
+        "page": "https://saikeystudios.com/product/271984/genius-witchs-roper-ranch/",
+        "key": "https://saikeystudios.com/patches/?patch_product=271984&patch_item=e57e8bd5-99a4-46a2-afc1-6eb20ae8e1bb"
+      },
+      "version": null,
+      "languages": [
+        "en",
+        "ja",
+        "zh-hans",
+        "zh-hant"
+      ],
+      "adult": true,
+      "branch": null,
+      "status": "ok",
+      "verified": false,
+      "notes": "",
+      "files": [
+        {
+          "host": "page",
+          "url": "https://saikeystudios.com/patches/?patch_product=271984&patch_item=e57e8bd5-99a4-46a2-afc1-6eb20ae8e1bb",
+          "name": null,
+          "format": null,
+          "size": null,
+          "sha256": null
+        }
+      ],
+      "added": "2026-12-12",
+      "checked": "2026-12-12"
+    }
+  ]
+}
