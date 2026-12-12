@@ -33,7 +33,40 @@
         }
       ],
       "added": "2026-10-11",
-      "checked": "2026-11-23"
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "patchmoe-torawase-the-girl-in-the-mirror-dlc-patch-2",
+      "name": "TORAWASE: The Girl in the Mirror DLC patch",
+      "kind": "adult",
+      "official": true,
+      "by": "patch.moe",
+      "source": {
+        "site": "patchmoe",
+        "page": "https://www.patch.moe/",
+        "key": "https://download.patch.moe/TORAWASE_patch_EN_20261209.zip"
+      },
+      "version": null,
+      "languages": [
+        "en"
+      ],
+      "adult": true,
+      "branch": null,
+      "status": "ok",
+      "verified": false,
+      "notes": "",
+      "files": [
+        {
+          "host": "direct",
+          "url": "https://download.patch.moe/TORAWASE_patch_EN_20261209.zip",
+          "name": "TORAWASE_patch_EN_20261209.zip",
+          "format": "zip",
+          "size": 1010837957,
+          "sha256": "555ff1ad31e0eec3bf238b2de1fc17951815b43e5c767b1b2be89c95e0f782da"
+        }
+      ],
+      "added": "2026-12-09",
+      "checked": "2026-12-09"
     },
     {
       "id": "vndb-fan-patch",
@@ -66,7 +99,7 @@
         }
       ],
       "added": "2026-10-11",
-      "checked": "2026-11-22"
+      "checked": "2026-12-06"
     }
   ]
 }

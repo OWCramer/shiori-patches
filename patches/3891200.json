@@ -66,7 +66,7 @@
         }
       ],
       "added": "2026-10-26",
-      "checked": "2026-11-23"
+      "checked": "2026-12-07"
     },
     {
       "id": "vndb-gurigucha-live",
@@ -100,7 +100,7 @@
         }
       ],
       "added": "2026-10-11",
-      "checked": "2026-11-26"
+      "checked": "2026-12-10"
     },
     {
       "id": "vndb-gurigucha-live-append-ai-tl",
@@ -134,7 +134,7 @@
         }
       ],
       "added": "2026-10-11",
-      "checked": "2026-11-26"
+      "checked": "2026-12-10"
     }
   ]
 }

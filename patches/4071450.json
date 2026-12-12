@@ -1,0 +1,42 @@
+{
+  "appID": 4071450,
+  "title": "Pink Light",
+  "patches": [
+    {
+      "id": "saikey-pink-light-patch",
+      "name": "Pink Light patch",
+      "kind": "adult",
+      "official": true,
+      "by": "Saikey Studios",
+      "source": {
+        "site": "saikey",
+        "page": "https://saikeystudios.com/product/164469/pink-light/",
+        "key": "https://saikeystudios.com/patches/?patch_product=164469&patch_item=5573366b-afcf-4797-b998-aca888a26a38"
+      },
+      "version": null,
+      "languages": [
+        "en",
+        "ja",
+        "zh-hans",
+        "zh-hant"
+      ],
+      "adult": true,
+      "branch": null,
+      "status": "ok",
+      "verified": false,
+      "notes": "",
+      "files": [
+        {
+          "host": "page",
+          "url": "https://saikeystudios.com/patches/?patch_product=164469&patch_item=5573366b-afcf-4797-b998-aca888a26a38",
+          "name": null,
+          "format": null,
+          "size": null,
+          "sha256": null
+        }
+      ],
+      "added": "2026-12-05",
+      "checked": "2026-12-05"
+    }
+  ]
+}
