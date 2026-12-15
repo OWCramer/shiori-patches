@@ -78,6 +78,41 @@
       "checked": "2026-12-10"
     },
     {
+      "id": "vndb-fan-translation",
+      "name": "Fan translation",
+      "kind": "translation",
+      "official": false,
+      "by": "Fan patch",
+      "source": {
+        "site": "vndb",
+        "page": "https://vndb.org/r172683",
+        "key": "r172683",
+        "origin": "https://files.catbox.moe/26wole.zip"
+      },
+      "version": null,
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "adult": false,
+      "branch": null,
+      "status": "ok",
+      "verified": false,
+      "notes": "Listed on VNDB; the download is on the patch's own page.",
+      "files": [
+        {
+          "host": "page",
+          "url": "https://files.catbox.moe/26wole.zip",
+          "name": null,
+          "format": null,
+          "size": null,
+          "sha256": null
+        }
+      ],
+      "added": "2026-12-15",
+      "checked": "2026-12-15"
+    },
+    {
       "id": "vndb-katawa-shoujo-port",
       "name": "Katawa Shoujo Port",
       "kind": "translation",
