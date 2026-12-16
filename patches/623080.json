@@ -87,7 +87,7 @@
         "site": "vndb",
         "page": "https://vndb.org/r172683",
         "key": "r172683",
-        "origin": "https://files.catbox.moe/26wole.zip"
+        "origin": "https://files.catbox.moe/dhwtt2.zip"
       },
       "version": null,
       "languages": [
@@ -102,7 +102,7 @@
       "files": [
         {
           "host": "page",
-          "url": "https://files.catbox.moe/26wole.zip",
+          "url": "https://files.catbox.moe/dhwtt2.zip",
           "name": null,
           "format": null,
           "size": null,
@@ -110,7 +110,7 @@
         }
       ],
       "added": "2026-12-15",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     {
       "id": "vndb-katawa-shoujo-port",
