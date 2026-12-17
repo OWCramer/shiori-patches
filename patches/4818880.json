@@ -28,8 +28,8 @@
           "url": "https://download.patch.moe/sakuranouta_r18patch.zip",
           "name": "sakuranouta_r18patch.zip",
           "format": "zip",
-          "size": null,
-          "sha256": null
+          "size": 5779258411,
+          "sha256": "2bcf7e178305a226d7dfa583a3697e333bfdbc4d14dd6656ae9e31eb201094f6"
         }
       ],
       "added": "2026-12-16",
