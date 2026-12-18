@@ -1,0 +1,44 @@
+{
+  "appID": 4234750,
+  "title": "Kaiju Princess: Super Survivor Showdown",
+  "patches": [
+    {
+      "id": "saikey-kaiju-princess-super-survivor-showdown-patch",
+      "name": "Kaiju Princess: Super Survivor Showdown patch",
+      "kind": "adult",
+      "official": true,
+      "by": "Saikey Studios",
+      "source": {
+        "site": "saikey",
+        "page": "https://saikeystudios.com/patches/",
+        "key": "https://saikeystudios.com/zh-hant/patches/?patch_product=346747&patch_item=214c3ba5-e47c-47eb-b9df-15227cdfd233"
+      },
+      "version": null,
+      "languages": [
+        "en",
+        "ja",
+        "ko",
+        "ru",
+        "zh-hans",
+        "zh-hant"
+      ],
+      "adult": true,
+      "branch": null,
+      "status": "ok",
+      "verified": false,
+      "notes": "",
+      "files": [
+        {
+          "host": "page",
+          "url": "https://saikeystudios.com/zh-hant/patches/?patch_product=346747&patch_item=214c3ba5-e47c-47eb-b9df-15227cdfd233",
+          "name": null,
+          "format": null,
+          "size": null,
+          "sha256": null
+        }
+      ],
+      "added": "2026-12-18",
+      "checked": "2026-12-18"
+    }
+  ]
+}

@@ -40,7 +40,7 @@
         }
       ],
       "added": "2026-10-11",
-      "checked": "2026-11-26"
+      "checked": "2026-12-17"
     },
     {
       "id": "vndb-fan-patch-2",
@@ -75,7 +75,42 @@
         }
       ],
       "added": "2026-10-11",
-      "checked": "2026-11-26"
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "vndb-fan-translation",
+      "name": "Fan translation",
+      "kind": "translation",
+      "official": false,
+      "by": "Fan patch",
+      "source": {
+        "site": "vndb",
+        "page": "https://vndb.org/r172683",
+        "key": "r172683",
+        "origin": "https://files.catbox.moe/dhwtt2.zip"
+      },
+      "version": null,
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "adult": false,
+      "branch": null,
+      "status": "ok",
+      "verified": false,
+      "notes": "Listed on VNDB; the download is on the patch's own page.",
+      "files": [
+        {
+          "host": "page",
+          "url": "https://files.catbox.moe/dhwtt2.zip",
+          "name": null,
+          "format": null,
+          "size": null,
+          "sha256": null
+        }
+      ],
+      "added": "2026-12-15",
+      "checked": "2026-12-16"
     },
     {
       "id": "vndb-katawa-shoujo-port",
@@ -109,7 +144,7 @@
         }
       ],
       "added": "2026-10-11",
-      "checked": "2026-11-26"
+      "checked": "2026-12-17"
     }
   ]
 }
