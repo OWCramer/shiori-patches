@@ -36,6 +36,39 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "patchmoe-sakura-no-uta-to-dance-over-the-cherry-blossoms-dlc-2",
+      "name": "Sakura no Uta -To Dance Over the Cherry Blossoms- DLC patch",
+      "kind": "adult",
+      "official": true,
+      "by": "patch.moe",
+      "source": {
+        "site": "patchmoe",
+        "page": "https://www.patch.moe/",
+        "key": "https://download.patch.moe/sakuranouta_r18patch_20261225.zip"
+      },
+      "version": null,
+      "languages": [
+        "en"
+      ],
+      "adult": true,
+      "branch": null,
+      "status": "ok",
+      "verified": false,
+      "notes": "",
+      "files": [
+        {
+          "host": "direct",
+          "url": "https://download.patch.moe/sakuranouta_r18patch_20261225.zip",
+          "name": "sakuranouta_r18patch_20261225.zip",
+          "format": "zip",
+          "size": 5793115358,
+          "sha256": "ba34b6689aa8791e22b793e9099622545af0eae3e6aab709137168513f48eb8d"
+        }
+      ],
+      "added": "2026-12-25",
+      "checked": "2026-12-25"
+    },
+    {
       "id": "vndb-fan-patch",
       "name": "Fan patch",
       "kind": "translation",
