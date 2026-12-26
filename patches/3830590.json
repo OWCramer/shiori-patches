@@ -33,7 +33,41 @@
         }
       ],
       "added": "2026-11-17",
-      "checked": "2026-11-24"
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "vndb-fan-patch",
+      "name": "Fan patch",
+      "kind": "translation",
+      "official": false,
+      "by": "Hydra VN Suite",
+      "source": {
+        "site": "vndb",
+        "page": "https://vndb.org/r172724",
+        "key": "r172724",
+        "origin": "https://vn.hydra-verse.site/collection/kimi-wa-yasashiku-netorareru-lustful-betrayal"
+      },
+      "version": null,
+      "languages": [
+        "en"
+      ],
+      "adult": false,
+      "branch": null,
+      "status": "ok",
+      "verified": false,
+      "notes": "Listed on VNDB; the download is on the patch's own page.",
+      "files": [
+        {
+          "host": "page",
+          "url": "https://vn.hydra-verse.site/collection/kimi-wa-yasashiku-netorareru-lustful-betrayal",
+          "name": null,
+          "format": null,
+          "size": null,
+          "sha256": null
+        }
+      ],
+      "added": "2026-12-15",
+      "checked": "2026-12-22"
     }
   ]
 }

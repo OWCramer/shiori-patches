@@ -39,11 +39,11 @@
         }
       ],
       "added": "2026-10-11",
-      "checked": "2026-11-22"
+      "checked": "2026-12-20"
     },
     {
       "id": "vndb-fan-patch",
-      "name": "Fan patch",
+      "name": "Mosaic Restoration Patch",
       "kind": "translation",
       "official": false,
       "by": "fdsfgs",
@@ -73,7 +73,7 @@
         }
       ],
       "added": "2026-10-11",
-      "checked": "2026-11-26"
+      "checked": "2026-12-23"
     }
   ]
 }

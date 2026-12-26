@@ -1,0 +1,43 @@
+{
+  "appID": 4293020,
+  "title": "Cousin’s Playtime",
+  "patches": [
+    {
+      "id": "saikey-cousin-s-playtime-patch",
+      "name": "Cousin’s Playtime patch",
+      "kind": "adult",
+      "official": true,
+      "by": "Saikey Studios",
+      "source": {
+        "site": "saikey",
+        "page": "https://saikeystudios.com/product/168153/cousins-playtime/",
+        "key": "https://saikeystudios.com/patches/?patch_product=168153&patch_item=df076f4b-f058-48e6-b5cc-c45070743dc8"
+      },
+      "version": null,
+      "languages": [
+        "en",
+        "ja",
+        "ko",
+        "zh-hans",
+        "zh-hant"
+      ],
+      "adult": true,
+      "branch": null,
+      "status": "ok",
+      "verified": false,
+      "notes": "",
+      "files": [
+        {
+          "host": "page",
+          "url": "https://saikeystudios.com/patches/?patch_product=168153&patch_item=df076f4b-f058-48e6-b5cc-c45070743dc8",
+          "name": null,
+          "format": null,
+          "size": null,
+          "sha256": null
+        }
+      ],
+      "added": "2026-12-19",
+      "checked": "2026-12-26"
+    }
+  ]
+}
