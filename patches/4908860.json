@@ -1,0 +1,43 @@
+{
+  "appID": 4908860,
+  "title": "Kanade Escape",
+  "patches": [
+    {
+      "id": "saikey-kanade-escape-patch",
+      "name": "Kanade Escape patch",
+      "kind": "adult",
+      "official": true,
+      "by": "Saikey Studios",
+      "source": {
+        "site": "saikey",
+        "page": "https://saikeystudios.com/product/256881/kanade-escape/",
+        "key": "https://saikeystudios.com/patches/?patch_product=256881&patch_item=6238ef9e-e301-4d90-a243-f5738afaa03e"
+      },
+      "version": null,
+      "languages": [
+        "en",
+        "ja",
+        "ko",
+        "zh-hans",
+        "zh-hant"
+      ],
+      "adult": true,
+      "branch": null,
+      "status": "ok",
+      "verified": false,
+      "notes": "",
+      "files": [
+        {
+          "host": "page",
+          "url": "https://saikeystudios.com/patches/?patch_product=256881&patch_item=6238ef9e-e301-4d90-a243-f5738afaa03e",
+          "name": null,
+          "format": null,
+          "size": null,
+          "sha256": null
+        }
+      ],
+      "added": "2026-12-26",
+      "checked": "2026-12-26"
+    }
+  ]
+}
